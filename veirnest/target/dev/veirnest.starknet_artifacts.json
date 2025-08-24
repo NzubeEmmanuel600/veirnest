@@ -1,0 +1,1 @@
+{"version":1,"contracts":[{"id":"n4vupepsrcaca","package_name":"veirnest","contract_name":"HelloStarknet","module_path":"veirnest::HelloStarknet","artifacts":{"sierra":"veirnest_HelloStarknet.contract_class.json","casm":null}}]}
